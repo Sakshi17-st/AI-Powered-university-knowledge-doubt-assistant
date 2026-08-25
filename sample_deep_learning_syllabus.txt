@@ -1,0 +1,5 @@
+SAMPLE / DEMO DATA ONLY — Deep Learning syllabus.
+Unit 1: Neural network foundations: perceptrons, activation functions, loss functions, gradient descent and backpropagation.
+Unit 2: Convolutional Neural Networks (CNN): convolution filters, feature maps, pooling, padding, stride, image classification and transfer learning.
+Unit 3: Sequence models: Recurrent Neural Networks (RNN), LSTM, GRU, sequence-to-sequence learning and attention.
+Unit 4: Generative models and ethics: autoencoders, GANs, model evaluation, bias, privacy and responsible AI.
