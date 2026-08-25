@@ -1,4 +1,4 @@
-# Codenixia AI-Powered University Knowledge & Doubt Assistant
+AI-Powered University Knowledge & Doubt Assistant
 
 A production-style, source-grounded academic assistant for university students. It ingests permitted syllabus/notes documents, retrieves relevant passages, answers questions with sources, and builds a multi-day study plan from syllabus topics. The bundled Deep Learning file is explicitly **sample/demo data**, not a university claim.
 
